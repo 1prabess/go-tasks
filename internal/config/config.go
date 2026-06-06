@@ -8,7 +8,7 @@ import (
 )
 
 type Config struct {
-	Port string
+	Port             string
 	PostgresHost     string
 	PostgresPort     string
 	PostgresDB       string
@@ -62,7 +62,7 @@ func Load() (*Config, error) {
 	}
 
 	return &Config{
-		Port: getEnv("PORT", "8080"),
+		Port:             getEnv("PORT", "8080"),
 		PostgresHost:     host,
 		PostgresPort:     port,
 		PostgresDB:       db,
